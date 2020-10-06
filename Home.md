@@ -15,43 +15,43 @@ Welcome to the NodeJS-Express-project wiki!
 
 
 
-6) XXXXXXXX
+6) Heroku create DB and Insert the values after creating the table in heroku instance DB
 ![image](https://user-images.githubusercontent.com/71725293/95148069-507e9200-0737-11eb-9fcf-30feedba05cb.png)
 
-7) XXXXXXXX
+7) XXXXXXXX. [del]
 ![image](https://user-images.githubusercontent.com/71725293/95148072-52485580-0737-11eb-99a6-56765fe5451b.png)
 
-8) XXXXXXXX
+8) running the application on webstrom , which runs on port 3000
 ![image](https://user-images.githubusercontent.com/71725293/95148074-54121900-0737-11eb-8ee8-b3b07bdf569d.png)
 
-9) XXXXXXXX
+9) heroku local web run commands on console
 ![image](https://user-images.githubusercontent.com/71725293/95148078-55dbdc80-0737-11eb-91b2-c36bcae81c5e.png)
 
-10) XXXXXXXX
+10) heroku local web run , running on port 5000  web
 ![image](https://user-images.githubusercontent.com/71725293/95148081-58d6cd00-0737-11eb-9f14-98bcb3dae45a.png)
 
-11) XXXXXXXX
+11) manual deployment completed instance name showing below: 
 ![image](https://user-images.githubusercontent.com/71725293/95148085-5aa09080-0737-11eb-8fac-d3c0085d9ee3.png)
 
-12) XXXXXXXX
+12) Git add files and commit local
 ![image](https://user-images.githubusercontent.com/71725293/95148094-5e341780-0737-11eb-8733-a52d36224867.png)
 
-13) XXXXXXXX
+13) Create heroku and push the git 
 ![image](https://user-images.githubusercontent.com/71725293/95148104-612f0800-0737-11eb-8cf3-defecac6a598.png)
 
-14) XXXXXXXX
+14) pushing the git master completed
 ![image](https://user-images.githubusercontent.com/71725293/95148106-62f8cb80-0737-11eb-8b7b-acaf8573f4b4.png)
 
-15) XXXXXXXX
+15) Heroku open after pushing the git master
 ![image](https://user-images.githubusercontent.com/71725293/95148111-655b2580-0737-11eb-8d12-c192dfaf275b.png)
 
-16) XXXXXXXX
+16) A sample of the deployed instance running the DB desolate-coast-75338 
 ![image](https://user-images.githubusercontent.com/71725293/95148119-68561600-0737-11eb-962d-1ad04f0b47e4.png)
 
-17) XXXXXXXX
+17) Heroku NodeJS project instances running the deployments.
 ![image](https://user-images.githubusercontent.com/71725293/95148123-69874300-0737-11eb-9592-c1b025fb507f.png)
 
-18). App console
+18). App console with postgres DB installed and running
 ![image](https://user-images.githubusercontent.com/71725293/95148131-6be99d00-0737-11eb-9eba-f09e875af599.png)
 
 19)  Git hub connect in heroku , used for deployment 
