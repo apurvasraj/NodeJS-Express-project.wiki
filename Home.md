@@ -3,10 +3,7 @@ Welcome to the NodeJS-Express-project wiki!
 1) Webstrome download setup / express screenshot to show base working and postgres db install and access DB page in local  3000 port [webstrome run application]
 ![image](https://user-images.githubusercontent.com/71725293/95153701-ef5dbb00-0744-11eb-8124-25be9939c110.png)
 
-
 ![image](https://user-images.githubusercontent.com/71725293/95147610-12cd3980-0736-11eb-8c74-8151ab2504af.png)
-
-
 
 
 2) Heroku login, check versions and install postgress 
@@ -60,10 +57,13 @@ Welcome to the NodeJS-Express-project wiki!
 16) manual deployment completed instance name showing below: 
 ![image](https://user-images.githubusercontent.com/71725293/95148085-5aa09080-0737-11eb-8fac-d3c0085d9ee3.png)
 
+![image](https://user-images.githubusercontent.com/71725293/95153954-8a569500-0745-11eb-9c62-a5537f8bc32a.png)
+
+
 17) Git hub repo [https://github.com/apurvasraj/NodeJS-Express-project]
 ![image](https://user-images.githubusercontent.com/71725293/95148140-72781480-0737-11eb-94e4-4d5489c9ef18.png)
 
-END
+Thank You!
 
 
 
