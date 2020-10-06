@@ -3,14 +3,13 @@ Welcome to the NodeJS-Express-project wiki!
 1) Webstrome download setup / express screenshot to show base working and postgres db install and access DB page in local  3000 port [webstrome run application]
 ![image](https://user-images.githubusercontent.com/71725293/95147610-12cd3980-0736-11eb-8c74-8151ab2504af.png)
 
-2) Repeat postgress and access DB page in heroku local 5000 port  [heroku local web]
-![image](https://user-images.githubusercontent.com/71725293/95147764-840cec80-0736-11eb-9832-98eb78f87ee5.png)
+
 
 
 3) Heroku login, check versions and install postgress 
 ![](https://user-images.githubusercontent.com/71725293/95147955-11504100-0737-11eb-8c90-2225e36b4415.png) 
 
-5) XXXXXXXX
+5) Heroku login, check versions and install postgress. CONT.
 ![image](https://user-images.githubusercontent.com/71725293/95148062-4eb4ce80-0737-11eb-90dd-f3ee1a520bf2.png)
 
 
@@ -18,10 +17,10 @@ Welcome to the NodeJS-Express-project wiki!
 6) Heroku create DB and Insert the values after creating the table in heroku instance DB
 ![image](https://user-images.githubusercontent.com/71725293/95148069-507e9200-0737-11eb-9fcf-30feedba05cb.png)
 
-7) XXXXXXXX. [del]
+7) Repeat postgress and access DB page in heroku local 5000 port  [heroku local web]
 ![image](https://user-images.githubusercontent.com/71725293/95148072-52485580-0737-11eb-99a6-56765fe5451b.png)
 
-8) running the application on webstrom , which runs on port 3000
+8) running the application on webstrom , which runs on port 5000
 ![image](https://user-images.githubusercontent.com/71725293/95148074-54121900-0737-11eb-8ee8-b3b07bdf569d.png)
 
 9) heroku local web run commands on console
