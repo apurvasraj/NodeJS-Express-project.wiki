@@ -42,6 +42,9 @@ Welcome to the NodeJS-Express-project wiki!
 11) A sample of the deployed instance running the DB desolate-coast-75338 
 ![image](https://user-images.githubusercontent.com/71725293/95148119-68561600-0737-11eb-962d-1ad04f0b47e4.png)
 
+![image](https://user-images.githubusercontent.com/71725293/95155018-08b43680-0748-11eb-97f9-08c4f43d594e.png)
+
+
 12) Heroku NodeJS project instances running the deployments.
 ![image](https://user-images.githubusercontent.com/71725293/95148123-69874300-0737-11eb-9592-c1b025fb507f.png)
 
