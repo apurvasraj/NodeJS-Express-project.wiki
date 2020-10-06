@@ -25,8 +25,7 @@ Welcome to the NodeJS-Express-project wiki!
 10) heroku local web run , running on port 5000  web
 ![image](https://user-images.githubusercontent.com/71725293/95148081-58d6cd00-0737-11eb-9f14-98bcb3dae45a.png)
 
-11) manual deployment completed instance name showing below: 
-![image](https://user-images.githubusercontent.com/71725293/95148085-5aa09080-0737-11eb-8fac-d3c0085d9ee3.png)
+
 
 12) Git add files and commit local
 ![image](https://user-images.githubusercontent.com/71725293/95148094-5e341780-0737-11eb-8733-a52d36224867.png)
@@ -54,6 +53,9 @@ Welcome to the NodeJS-Express-project wiki!
 
 20) Deployment auto deploy and manual deploy . 
 ![image](https://user-images.githubusercontent.com/71725293/95148138-6f7d2400-0737-11eb-9f81-10df2566260d.png)
+
+11) manual deployment completed instance name showing below: 
+![image](https://user-images.githubusercontent.com/71725293/95148085-5aa09080-0737-11eb-8fac-d3c0085d9ee3.png)
 
 21) Git hub repo [https://github.com/apurvasraj/NodeJS-Express-project]
 ![image](https://user-images.githubusercontent.com/71725293/95148140-72781480-0737-11eb-94e4-4d5489c9ef18.png)
