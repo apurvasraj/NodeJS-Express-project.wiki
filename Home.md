@@ -17,11 +17,7 @@ Welcome to the NodeJS-Express-project wiki!
 6) Heroku create DB and Insert the values after creating the table in heroku instance DB
 ![image](https://user-images.githubusercontent.com/71725293/95148069-507e9200-0737-11eb-9fcf-30feedba05cb.png)
 
-7) Repeat postgress and access DB page in heroku local 5000 port  [heroku local web]
-![image](https://user-images.githubusercontent.com/71725293/95148072-52485580-0737-11eb-99a6-56765fe5451b.png)
 
-8) running the application on webstrom , which runs on port 5000
-![image](https://user-images.githubusercontent.com/71725293/95148074-54121900-0737-11eb-8ee8-b3b07bdf569d.png)
 
 9) heroku local web run commands on console
 ![image](https://user-images.githubusercontent.com/71725293/95148078-55dbdc80-0737-11eb-91b2-c36bcae81c5e.png)
