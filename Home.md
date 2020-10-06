@@ -8,7 +8,7 @@ Welcome to the NodeJS-Express-project wiki!
 
 
 3) Heroku login, check versions and install postgress 
-![](https://user-images.githubusercontent.com/71725293/95147955-11504100-0737-11eb-8c90-2225e36b4415.png)
+![](https://user-images.githubusercontent.com/71725293/95147955-11504100-0737-11eb-8c90-2225e36b4415.png) 
 
 5) XXXXXXXX
 ![image](https://user-images.githubusercontent.com/71725293/95148062-4eb4ce80-0737-11eb-90dd-f3ee1a520bf2.png)
@@ -51,16 +51,16 @@ Welcome to the NodeJS-Express-project wiki!
 17) XXXXXXXX
 ![image](https://user-images.githubusercontent.com/71725293/95148123-69874300-0737-11eb-9592-c1b025fb507f.png)
 
-18) XXXXXXXX
+18). App console
 ![image](https://user-images.githubusercontent.com/71725293/95148131-6be99d00-0737-11eb-9eba-f09e875af599.png)
 
-19) XXXXXXXX
+19)  Git hub connect in heroku , used for deployment 
 ![image](https://user-images.githubusercontent.com/71725293/95148134-6db36080-0737-11eb-876a-36c5203c4c1f.png)
 
-20) XXXXXXXX
+20) Deployment auto deploy and manual deploy . 
 ![image](https://user-images.githubusercontent.com/71725293/95148138-6f7d2400-0737-11eb-9f81-10df2566260d.png)
 
-21) XXXXXXXX
+21) Git hub repo [https://github.com/apurvasraj/NodeJS-Express-project]
 ![image](https://user-images.githubusercontent.com/71725293/95148140-72781480-0737-11eb-94e4-4d5489c9ef18.png)
 
 END
